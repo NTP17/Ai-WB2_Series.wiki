@@ -10,7 +10,7 @@
 
 If you have already met all requirements, feel free to skip the rest of these steps below.
 
-## Setting Environment Variables
+# Setting Environment Variables
 o	Press Win + R, in the text box type _control panel_:
 
 ![image](https://github.com/NTP17/Ai-WB2_Series/assets/108677525/edb83f19-11c5-4d52-be9d-f000c55f0913)
