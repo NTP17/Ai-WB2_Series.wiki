@@ -8,7 +8,7 @@
 
 •	[Software Development Kit for Ai-WB2 Series](https://drive.google.com/file/d/1CpdKCQ5eNje8mF5J-GvGqPW6yEQZwnUc).
 
-If you have already met all requirements, feel free to skip the rest of these steps below.
+If you have already met all requirements, feel free to skip the rest of those steps below.
 
 # Setting Environment Variables
 o	Press Win + R, in the text box type `control panel`:
