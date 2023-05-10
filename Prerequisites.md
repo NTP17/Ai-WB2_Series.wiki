@@ -46,3 +46,46 @@ o	Click _New_, then _Browse…_, and select the _\toolchain\riscv\MSYS\bin_ fold
 ![image](https://github.com/NTP17/Ai-WB2_Series/assets/108677525/db47e413-80c1-4d9d-b87c-cb5dd89dd9bc)
 
 o	Double check the newly added user variable and system path. When done, click _OK_ two more times to save all changes and close the _Environment Variables_ and _System Properties_ window.
+
+# Installing MSYS2 and make
+o	Go to https://msys2.org/. Scroll down and click the download link under Installation section.
+
+![image](https://github.com/NTP17/Ai-WB2_Series/assets/108677525/9d9d19ae-1183-4833-9769-b4c1b5022720)
+
+o	Wait for the download to finish, then run the installation.
+
+![image](https://github.com/NTP17/Ai-WB2_Series/assets/108677525/38007ac4-83db-4321-a7bc-795b1908ae7e)
+
+o	Click _Next_. Specify where MSYS2 will be installed, default is _C:\msys64_.
+
+![image](https://github.com/NTP17/Ai-WB2_Series/assets/108677525/a42d7f57-5a56-4b4a-b3f0-18728bba15f8)
+
+o	_Next_. Leave this part unchanged.
+
+![image](https://github.com/NTP17/Ai-WB2_Series/assets/108677525/e6022e76-57ec-44ae-85b0-01dc0d880838)
+
+o	_Next_. Wait for installation to complete.
+
+![image](https://github.com/NTP17/Ai-WB2_Series/assets/108677525/f4317ed5-3814-43f3-8cfb-ef14cc9b9501)
+
+![image](https://github.com/NTP17/Ai-WB2_Series/assets/108677525/cf7b9e8f-de35-4b35-a89c-55954edc5a29)
+
+o	_Next_. Leave the checkbox checked, and click _Finish_ to launch MSYS2.
+
+![image](https://github.com/NTP17/Ai-WB2_Series/assets/108677525/fd88ee32-a338-4bc8-af8a-708dec2aba63)
+
+o	A black terminal window will appear:
+
+![image](https://github.com/NTP17/Ai-WB2_Series/assets/108677525/41e78d90-6ea9-408b-ae77-49c33a244d97)
+
+o	Inside the terminal, type **pacman -S make**:
+
+![image](https://github.com/NTP17/Ai-WB2_Series/assets/108677525/43fc7f0e-46e1-4b48-ae7c-a79b4d88cf9d)
+
+o	Press Enter, then type **y** and Enter again when prompted:
+
+![image](https://github.com/NTP17/Ai-WB2_Series/assets/108677525/5eed2baf-14ee-4196-ab3f-57cacdac18ad)
+
+![image](https://github.com/NTP17/Ai-WB2_Series/assets/108677525/a30c269b-95a1-4b88-be0a-662649076d9f)
+
+o	You have successfully installed make. You may close this window now.
